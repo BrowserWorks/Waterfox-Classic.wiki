@@ -47,6 +47,7 @@ Since 2017, where Classic remained on v56 and the browsers split off, not all pa
 * Bug 1663642 (Reverted)
 * Bug 1666140
 * Bug 1666300
+* Bug 1667102
 * Bug 1667113
 * Bug 1667456
 * Bug 1667912
